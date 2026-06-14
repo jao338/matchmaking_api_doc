@@ -1,0 +1,32 @@
+Requisitos
+
+Requisitos funcionais
+
+RF001 - Cadastrar jogador
+RF002 - Atualizar jogador
+RF003 - Remover jogador
+RF004 - Listar jogadores
+RF005 - Popular jogadores aleatórios
+RF006 - Popular partidas aleatórias
+RF007 - Iniciar processo de matchmaking
+RF008 - Encerrar processo de matchmaking
+RF009 - Criar partidas automaticamente
+RF010 - Consultar partidas em andamento
+RF011 - Consultar histórico de partidas
+RF012 - Consultar fila de espera
+RF013 - Registrar vencedor da partida
+RF014 - Atualizar ranking dos jogadores
+RF015 - Permitir filtros de consulta
+
+Não Funcionais
+
+RNF001 - Desenvolvido com Node.js e TypeScript
+RNF002 - Arquitetura baseada em Services
+RNF003 - Tipagem estrita
+RNF004 - Logs estruturados
+RNF005 - Testes unitários
+RNF006 - Código seguindo Clean Code
+RNF007 - Permitir futura integração com Redis
+RNF008 - Permitir futura integração com filas
+RNF009 - Permitir futura integração com notificações
+RNF010 - Utilizar ESLint e Prettier
